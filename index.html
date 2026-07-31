@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Tu simulador de tareas diarias</p>
+    </header>
+    <main>
+        <section id="form-section">
+            <form id="form-tarea">
+                <input type="text" id="input-tarea" placeholder="Escribe una nueva tarea..." required>
+                <button type="submit" id="btn-agregar">Agregar</button>
+            </form>
+        </section>
+        <section id="contador-section">
+            <p>Tareas pendientes: <span id="contador">0</span></p>
+        </section>
+
+        <section id="lista-section">
+            <ul id="lista-tareas">
+
+            </ul>
+        </section>
+        <section id="acciones-section">
+            <button id="btn-eliminar-completadas">Eliminar completadas</button>
+        </section>
+
+    </main>
+    <footer>
+        <footer>
+            <p>&copy; 2026 TaskFlow. Proyecto de práctica - JavaScript.</p>
+        </footer>
+
+    </footer>
+</body>
+
+</html>
